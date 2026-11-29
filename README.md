@@ -1,0 +1,27 @@
+# AI Engineering Lab
+
+A new production-grade applied-AI project every week. Each one is small enough to read in 15 minutes and built the way I'd build it for a client:
+- tested
+- documented
+- honest about trade-offs
+- runnable offline without API keys
+
+## Projects
+
+| # | Project | What it shows |
+|---|---|---|
+| | *First project lands this week* | |
+
+## Flagship projects
+
+| Repo | What it does |
+|---|---|
+| [llm-cost-router](https://github.com/knaman9189/llm-cost-router) | Cuts LLM API spend with a cheap-to-premium model cascade, quality gates, caching and fallback |
+| [production-rag-kit](https://github.com/knaman9189/production-rag-kit) | RAG that cites its sources, refuses when it doesn't know, and comes with an eval harness |
+| [openapi-mcp-bridge](https://github.com/knaman9189/openapi-mcp-bridge) | Turns any OpenAPI spec into an MCP server so AI agents can use your API safely |
+
+## About
+
+I'm Naman Kaushik, a backend and applied-AI engineer with 15 years of experience. I work on production RAG, LLM cost optimisation, AI agents and MCP integrations.
+
+**→ [namankaushik.me](https://namankaushik.me)**
