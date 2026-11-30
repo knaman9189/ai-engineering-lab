@@ -20,6 +20,7 @@ A new production-grade applied-AI project every week. Each one is small enough t
 | [production-rag-kit](https://github.com/knaman9189/production-rag-kit) | RAG that cites its sources, refuses when it doesn't know, and comes with an eval harness |
 | [openapi-mcp-bridge](https://github.com/knaman9189/openapi-mcp-bridge) | Turns any OpenAPI spec into an MCP server so AI agents can use your API safely |
 | [ai-document-extractor](https://github.com/knaman9189/ai-document-extractor) | Turns invoices into validated data, with accounting checks, a hallucination guard and a review queue |
+| [ai-support-agent](https://github.com/knaman9189/ai-support-agent) | Support agent with triage, cited help-centre answers, guarded refund tools, PII redaction and human handoff |
 | [lead-enrichment-pipeline](https://github.com/knaman9189/lead-enrichment-pipeline) | Dedupes and enriches lead lists with a cost-tiered cascade: free website data first, paid providers only for gaps |
 
 ## About
