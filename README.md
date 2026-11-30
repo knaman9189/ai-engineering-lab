@@ -1,6 +1,6 @@
 # AI Engineering Lab
 
-A new production-grade applied-AI project every week. Each one is small enough to read in 15 minutes and built the way I'd build it for a client:
+Small applied-AI projects, each readable in about 15 minutes and built the way I'd build it for a client:
 - tested
 - documented
 - honest about trade-offs
