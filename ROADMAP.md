@@ -3,7 +3,7 @@
 Projects are built roughly in this order, chosen for client demand. Tick each one when it ships.
 
 - [x] 01 - ai-document-extractor: shipped as its own repo -> https://github.com/knaman9189/ai-document-extractor (weekly job: skip this item)
-- [ ] 02 - company-enrichment-agent: research a company from its domain with a cost-tiered multi-provider cascade, LLM-as-judge dedup and caching
+- [x] 02 - company-enrichment-agent: shipped as its own repo -> https://github.com/knaman9189/lead-enrichment-pipeline (weekly job: skip this item)
 - [ ] 03 - llm-eval-ci: prompt/model regression tests that run in CI (golden sets, LLM-as-judge rubric, diff report on PRs)
 - [ ] 04 - support-triage-agent: classify, prioritise and route support tickets, then draft grounded replies from a help centre
 - [ ] 05 - semantic-search-api: pgvector-style hybrid search API with reranking, filters and relevance evals
