@@ -2,7 +2,7 @@
 
 Projects are built roughly in this order, chosen for client demand. Tick each one when it ships.
 
-- [ ] 01 - ai-document-extractor: invoices/receipts/contracts (PDF or text) -> schema-validated JSON with per-field confidence and a human-review queue
+- [x] 01 - ai-document-extractor: shipped as its own repo -> https://github.com/knaman9189/ai-document-extractor (weekly job: skip this item)
 - [ ] 02 - company-enrichment-agent: research a company from its domain with a cost-tiered multi-provider cascade, LLM-as-judge dedup and caching
 - [ ] 03 - llm-eval-ci: prompt/model regression tests that run in CI (golden sets, LLM-as-judge rubric, diff report on PRs)
 - [ ] 04 - support-triage-agent: classify, prioritise and route support tickets, then draft grounded replies from a help centre

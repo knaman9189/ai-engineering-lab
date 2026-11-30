@@ -19,6 +19,7 @@ A new production-grade applied-AI project every week. Each one is small enough t
 | [llm-cost-router](https://github.com/knaman9189/llm-cost-router) | Cuts LLM API spend with a cheap-to-premium model cascade, quality gates, caching and fallback |
 | [production-rag-kit](https://github.com/knaman9189/production-rag-kit) | RAG that cites its sources, refuses when it doesn't know, and comes with an eval harness |
 | [openapi-mcp-bridge](https://github.com/knaman9189/openapi-mcp-bridge) | Turns any OpenAPI spec into an MCP server so AI agents can use your API safely |
+| [ai-document-extractor](https://github.com/knaman9189/ai-document-extractor) | Turns invoices into validated data, with accounting checks, a hallucination guard and a review queue |
 
 ## About
 
