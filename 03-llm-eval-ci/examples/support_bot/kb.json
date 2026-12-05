@@ -1,0 +1,18 @@
+[
+  {"keywords": ["refund", "refunds", "money", "back", "request", "cancel"], "source": "billing/refunds",
+   "answer": "You can request a full refund within 30 days of purchase. Refunds go back to the original payment method within 5-10 business days."},
+  {"keywords": ["price", "pricing", "cost", "plan", "plans", "pro", "month", "much"], "source": "pricing",
+   "answer": "The Pro plan costs $29 per user per month. Annual billing saves 20%."},
+  {"keywords": ["export", "csv", "download", "invoices"], "source": "help/export",
+   "answer": "You can export all invoices as CSV from Settings > Data. Exports include line items, customer details and tax fields."},
+  {"keywords": ["sso", "saml", "single", "sign", "okta"], "source": "security/sso",
+   "answer": "SSO via SAML is available on the Enterprise plan. It supports Okta, Azure AD and Google Workspace."},
+  {"keywords": ["password", "reset", "forgot", "login"], "source": "help/account",
+   "answer": "Use 'Forgot password' on the login page and we will email you a reset link. The link expires after 1 hour."},
+  {"keywords": ["vat", "tax", "taxes", "eu", "rates"], "source": "help/tax",
+   "answer": "Ledgerly calculates VAT automatically for EU customers based on the buyer's country. You can override rates per invoice."},
+  {"keywords": ["delete", "account", "data", "retention", "close"], "source": "privacy/retention",
+   "answer": "Closing your account deletes your data after 30 days. Contact support within that window to restore it."},
+  {"keywords": ["api", "rate", "limit", "requests", "minute"], "source": "developers/limits",
+   "answer": "The API allows 100 requests per minute per workspace. Higher limits are available on Enterprise."}
+]

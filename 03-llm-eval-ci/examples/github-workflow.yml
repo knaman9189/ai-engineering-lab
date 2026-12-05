@@ -1,0 +1,43 @@
+# Example: gate prompt changes on pull requests in YOUR repo.
+# Copy to .github/workflows/llm-eval.yml and adjust paths.
+# Baseline = the prompt on the target branch, candidate = the prompt in the PR.
+name: llm-eval
+on:
+  pull_request:
+    paths: ["prompts/**", "evals/**"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "git+https://github.com/knaman9189/ai-engineering-lab.git#subdirectory=03-llm-eval-ci"
+      - name: Baseline prompt from target branch
+        run: git show origin/${{ github.base_ref }}:prompts/support.txt > /tmp/baseline.txt
+      - name: Run both prompts on the golden set
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LLM_MODEL: gpt-4o-mini
+          LLM_JUDGE_MODEL: gpt-4o
+        run: |
+          llm-eval run --provider openai --judge llm --suite evals/golden.jsonl \
+            --prompt /tmp/baseline.txt --out /tmp/base.json --cache .llm-eval-cache.db
+          llm-eval run --provider openai --judge llm --suite evals/golden.jsonl \
+            --prompt prompts/support.txt --out /tmp/cand.json --cache .llm-eval-cache.db
+      - name: Compare and gate
+        id: gate
+        run: llm-eval compare /tmp/base.json /tmp/cand.json --markdown /tmp/report.md
+      - name: Comment report on the PR
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.pull_request.number }} --body-file /tmp/report.md

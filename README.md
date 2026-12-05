@@ -10,7 +10,7 @@ Small applied-AI projects, each readable in about 15 minutes and built the way I
 
 | # | Project | What it shows |
 |---|---|---|
-| | *First project lands this week* | |
+| 03 | [llm-eval-ci](03-llm-eval-ci) | Regression tests for prompts and models: golden sets, rubric judge, cost tracking and a CI gate that blocks a PR when answers get worse |
 
 ## Flagship projects
 
