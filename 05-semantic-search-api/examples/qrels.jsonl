@@ -1,0 +1,35 @@
+{"query": "how do I reset my password", "relevant": ["kb-001"], "filters": [], "tag": "plain"}
+{"query": "forgot pasword link expired", "relevant": ["kb-001"], "filters": [], "tag": "typo"}
+{"query": "E-4012", "relevant": ["kb-004"], "filters": [], "tag": "code"}
+{"query": "saml login error clock skew", "relevant": ["kb-004", "kb-003"], "filters": [], "tag": "plain"}
+{"query": "card got declined when paying", "relevant": ["kb-005"], "filters": [], "tag": "plain"}
+{"query": "where can I download my invoices as pdf", "relevant": ["kb-006"], "filters": [], "tag": "plain"}
+{"query": "invoicing pdf download", "relevant": ["kb-006"], "filters": [], "tag": "word-form"}
+{"query": "get my money back on annual plan", "relevant": ["kb-008"], "filters": [], "tag": "paraphrase"}
+{"query": "add vat number to invoice", "relevant": ["kb-009"], "filters": [], "tag": "plain"}
+{"query": "export transactions csv", "relevant": ["kb-010"], "filters": [], "tag": "plain"}
+{"query": "email a report every week automatically", "relevant": ["kb-011"], "filters": [], "tag": "paraphrase"}
+{"query": "bank transactions not importing anymore", "relevant": ["kb-015", "kb-014"], "filters": [], "tag": "paraphrase"}
+{"query": "duplicate transaction error", "relevant": ["kb-017"], "filters": [], "tag": "plain"}
+{"query": "E-3307 duplicates", "relevant": ["kb-017"], "filters": [], "tag": "code"}
+{"query": "invite a colleague to the workspace", "relevant": ["kb-018"], "filters": [], "tag": "plain"}
+{"query": "read only access for my accountant", "relevant": ["kb-019"], "filters": [], "tag": "plain"}
+{"query": "429 too many requests api", "relevant": ["kb-021"], "filters": [], "tag": "code"}
+{"query": "verify webhook signature hmac", "relevant": ["kb-022"], "filters": [], "tag": "plain"}
+{"query": "permanently delete account data", "relevant": ["kb-023", "kb-024"], "filters": [], "tag": "plain"}
+{"query": "scan receipts without internet", "relevant": ["kb-025", "kb-026"], "filters": [], "tag": "paraphrase"}
+{"query": "two factor authentcation setup", "relevant": ["kb-002"], "filters": [], "tag": "typo"}
+{"query": "lock period so nobody edits old transactions", "relevant": ["kb-027"], "filters": [], "tag": "plain"}
+{"query": "stop paying for pro", "relevant": ["kb-028"], "filters": [], "tag": "paraphrase"}
+{"query": "foreign exchange gains", "relevant": ["kb-013"], "filters": [], "tag": "plain"}
+{"query": "error", "relevant": ["kb-004"], "filters": [{"field": "product", "op": "eq", "value": "account"}], "tag": "filter"}
+{"query": "export", "relevant": ["kb-020", "kb-024"], "filters": [{"field": "plans", "op": "eq", "value": "enterprise"}, {"field": "product", "op": "eq", "value": "account"}], "tag": "filter"}
+{"query": "recent banking changes", "relevant": ["kb-015", "kb-017"], "filters": [{"field": "product", "op": "eq", "value": "banking"}, {"field": "updated", "op": "gte", "value": "2026-06-01"}], "tag": "filter"}
+{"query": "reconcilation suggestions", "relevant": ["kb-016"], "filters": [], "tag": "typo"}
+{"query": "recieve webhook events", "relevant": ["kb-022"], "filters": [], "tag": "typo"}
+{"query": "okta sso setup", "relevant": ["kb-003"], "filters": [], "tag": "plain"}
+{"query": "can I refund a monthly plan", "relevant": ["kb-008"], "filters": [], "tag": "plain"}
+{"query": "how many years of invoices can I download", "relevant": ["kb-006"], "filters": [], "tag": "plain"}
+{"query": "bank conection needs reauthorizing", "relevant": ["kb-015"], "filters": [], "tag": "typo"}
+{"query": "who changed permissions trail", "relevant": ["kb-020", "kb-019"], "filters": [], "tag": "paraphrase"}
+{"query": "multicurrency balances", "relevant": ["kb-013"], "filters": [], "tag": "word-form"}
