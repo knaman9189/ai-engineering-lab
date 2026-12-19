@@ -12,6 +12,7 @@ Small applied-AI projects, each readable in about 15 minutes and built the way I
 |---|---|---|
 | 03 | [llm-eval-ci](03-llm-eval-ci) | Regression tests for prompts and models: golden sets, rubric judge, cost tracking and a CI gate that blocks a PR when answers get worse |
 | 05 | [semantic-search-api](05-semantic-search-api) | Hybrid keyword + vector search API with metadata filters, reranking, idempotent indexing and relevance evals (Recall@5, MRR, nDCG) gated in CI |
+| 06 | [agent-guardrails](06-agent-guardrails) | Tool-using agent with a policy engine, human approvals, budgets, idempotent writes, a hash-chained audit log and prompt-injection defences, plus a red-team eval (harmful attacks 6/6 → 1/6) |
 
 ## Flagship projects
 
